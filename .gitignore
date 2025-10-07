@@ -1,0 +1,14 @@
+.DS_Store
+*.pyc
+__pycache__/
+*.pkl
+*.faiss
+.venv/
+api/.venv/
+web/node_modules/
+web/.next/
+web/.turbo/
+web/pnpm-lock.yaml
+web/yarn.lock
+web/package-lock.json
+coverage/
