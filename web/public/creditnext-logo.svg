@@ -1,0 +1,22 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cn-gradient" x1="8" y1="6" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5F9DF6"/>
+      <stop offset="0.5" stop-color="#7DD4FC"/>
+      <stop offset="1" stop-color="#FFD791"/>
+    </linearGradient>
+    <linearGradient id="cn-shadow" x1="18" y1="18" x2="38" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cn-clip">
+      <rect width="48" height="48" rx="16" transform="translate(4 4)"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cn-clip)">
+    <rect x="4" y="4" width="48" height="48" rx="16" fill="url(#cn-gradient)"/>
+    <rect x="4" y="4" width="48" height="48" rx="16" fill="url(#cn-shadow)"/>
+    <path d="M20.8 36C17.1 36 14 32.86 14 29C14 25.14 17.1 22 20.8 22H27V24.9H21.2C19.05 24.9 17.3 26.7 17.3 29C17.3 31.3 19.05 33.1 21.2 33.1H27V36H20.8Z" fill="#12325C"/>
+    <path d="M29.4 22H33.1L37.8 32.05H37.9V22H41.2V36H37.6L32.6 25.55H32.5V36H29.4V22Z" fill="#12325C"/>
+  </g>
+</svg>

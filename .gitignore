@@ -5,10 +5,9 @@ __pycache__/
 *.faiss
 .venv/
 api/.venv/
+api/.pytest_cache/
 web/node_modules/
 web/.next/
 web/.turbo/
-web/pnpm-lock.yaml
-web/yarn.lock
-web/package-lock.json
+web/.DS_Store
 coverage/

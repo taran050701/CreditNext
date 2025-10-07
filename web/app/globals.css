@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --daybreak-gradient: radial-gradient(circle at 20% 20%, rgba(95, 157, 246, 0.35), transparent 60%), radial-gradient(circle at 80% 10%, rgba(129, 212, 250, 0.32), transparent 55%), radial-gradient(circle at 50% 90%, rgba(255, 220, 150, 0.35), transparent 55%);
+}
+
+body {
+  @apply min-h-screen bg-white text-slate-900 antialiased;
+  background-image: var(--daybreak-gradient);
+  background-blend-mode: multiply;
+}
+
+a {
+  @apply text-brand-500 underline decoration-brand-300 decoration-2 hover:text-brand-600;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  @apply outline-none ring-2 ring-brand-400 ring-offset-2 ring-offset-white;
+}
